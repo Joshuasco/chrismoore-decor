@@ -1,0 +1,23 @@
+# env
+*.env.local
+
+# go
+backend/bin/
+backend/api
+backend/tmp/
+
+# node / next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+.DS_Store
+
+
+node_modules
+backend/.env
+
+# Secrets and editor config (auto-run tasks were used to deliver malware)
+config.bat
